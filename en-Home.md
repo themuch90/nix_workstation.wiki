@@ -38,7 +38,7 @@ the `base` flake input.
 | Local user | local administrator with sudo | [Common changes](en-Common-changes) |
 | Active Directory | domain join, AD logins also offline, sudo for Domain Admins | [Active Directory](en-Active-Directory) |
 | Desktop | KDE Plasma 6 and SDDM with the last user pre-filled | [Structure and modules](en-Structure-and-modules) |
-| Applications | Firefox, Microsoft 365, VS Code, WhatsApp, FreeRDP, Pinta, NAPS2, Haruna, SolidCraft, PrusaSlicer | [References](en-References#applications) |
+| Applications | Firefox, Microsoft 365, VS Code, WhatsApp, FreeRDP, Pinta, NAPS2, Haruna, OBS Studio, SolidCraft, PrusaSlicer | [References](en-References#applications) |
 | Proxmox VE | Web UI at `https://172.30.20.1:8006`, VM network 172.30.20.0/24 with NAT | [Proxmox and VM network](en-Proxmox-and-VM-network) |
 | VM Station | multiple Proxmox servers, RDP and SSH consoles in tabs | [VM Station](en-VM-Station) |
 | Drivers | firmware, Intel/AMD/NVIDIA graphics, printers, scanners; `driver-check` | [Drivers and firmware](en-Drivers-and-firmware) |

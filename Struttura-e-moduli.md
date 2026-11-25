@@ -52,7 +52,7 @@ my.desktop.plasma.showUserList = true;              # lista utenti con avatar al
 | `my.users.localAdmin` | amministratore locale (sudo) sempre disponibile, password di root opzionale |
 | `my.activeDirectory` | SSSD + adcli, login offline, sudo per gruppi/utenti AD |
 | `my.desktop.plasma` | KDE Plasma 6, SDDM con l'ultimo utente, Bloc Num, Dolphin a dettagli, finestre in primo piano, Wi-Fi per tutti gli utenti |
-| `my.apps.*` | Firefox, Microsoft 365, ONLYOFFICE (spento), LocalSend, VS Code, WhatsApp (ZapZap), xfreerdp, Pinta, NAPS2, Haruna, SolidCraft, PrusaSlicer |
+| `my.apps.*` | Firefox, Microsoft 365, ONLYOFFICE (spento), LocalSend, VS Code, WhatsApp (ZapZap), xfreerdp, Pinta, NAPS2, Haruna, OBS Studio, SolidCraft, PrusaSlicer |
 | `my.virtualization` | Proxmox VE, rete VM `vmbr1` con NAT, DHCP e DNS |
 | `my.vmstation` | VM Station |
 | `my.hardware.drivers` | firmware, microcodice, video, Bluetooth, stampanti, scanner |

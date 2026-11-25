@@ -36,6 +36,7 @@ Unless stated otherwise, packages come from [nixpkgs](https://github.com/NixOS/n
 | [Pinta](https://www.pinta-project.com) | `my.apps.pinta` | nixpkgs |
 | [NAPS2](https://www.naps2.com) | `my.apps.naps2` | nixpkgs |
 | [Haruna](https://haruna.kde.org) | `my.apps.haruna` | nixpkgs |
+| [OBS Studio](https://obsproject.com) | `my.apps.obsstudio` | nixpkgs |
 | [PrusaSlicer](https://github.com/prusa3d/PrusaSlicer) | `my.apps.prusaslicer` | nixpkgs |
 | [Bambu Studio](https://github.com/bambulab/BambuStudio) | `my.apps.bambustudio` (off by default) | nixpkgs, AGPL with a proprietary network plugin; **compiled locally** (see below) |
 | [SolidCraft](https://github.com/tangency-labs/solidcraft) | `my.apps.solidcraft` | project flake, stable releases only ([Updates](en-Updates#stable-releases-only)); **compiled locally** (see below) |

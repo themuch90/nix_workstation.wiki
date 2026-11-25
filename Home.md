@@ -37,7 +37,7 @@ input `base` del flake.
 | Utente locale | amministratore locale con sudo | [Modifiche frequenti](Modifiche-frequenti) |
 | Active Directory | join al dominio, accesso con utenti AD anche fuori rete, sudo per i Domain Admins | [Active Directory](Active-Directory) |
 | Desktop | KDE Plasma 6 e SDDM con l'ultimo utente precompilato | [Struttura e moduli](Struttura-e-moduli) |
-| Applicazioni | Firefox, Microsoft 365, VS Code, WhatsApp, FreeRDP, Pinta, NAPS2, Haruna, SolidCraft, PrusaSlicer | [Riferimenti](Riferimenti#applicazioni) |
+| Applicazioni | Firefox, Microsoft 365, VS Code, WhatsApp, FreeRDP, Pinta, NAPS2, Haruna, OBS Studio, SolidCraft, PrusaSlicer | [Riferimenti](Riferimenti#applicazioni) |
 | Proxmox VE | Web UI su `https://172.30.20.1:8006`, rete VM 172.30.20.0/24 con NAT | [Proxmox e rete VM](Proxmox-e-rete-VM) |
 | VM Station | più server Proxmox, console RDP e SSH in schede | [VM Station](VM-Station) |
 | Driver | firmware, grafica Intel/AMD/NVIDIA, stampanti, scanner; `driver-check` | [Driver e firmware](Driver-e-firmware) |
